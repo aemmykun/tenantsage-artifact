@@ -318,14 +318,14 @@ The proposed architecture does not:
 
 Conclusion
 
-Enterprise AI requires more than post-retrieval filtering or model-level safety controls. Governance must establish the requester’s verified authority, evaluate the applicable policy, and seal the eligible evidence boundary before retrieval begins.
+Enterprise AI requires more than post-retrieval filtering or model-level safety controls. Governance must establish the requester’s verified authority, evaluate the applicable policy, and seal the Eligible Evidence Boundary before retrieval begins.
 
 Retrieval must remain constrained by that boundary. Context construction and generation must depend on completed, verified retrieval evidence, while disclosure and action must depend on independent validation.
 
 This creates an enforceable operating principle:
 
 No verified authority → no retrieval.
-No sealed eligible evidence boundary → no retrieval.
+No sealed Eligible Evidence Boundary → no retrieval.
 No completed and verified retrieval receipt → no governed context or generation.
 No validated output → no disclosure or execution.
 
